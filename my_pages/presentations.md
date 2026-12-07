@@ -6,6 +6,19 @@ title: Presentations and Posters
 I love science communication and especially spoken presentations. Here I have linked to a small collection of some of the presentations and posters I've had the opportunity to share.
 
 ## Sample Presentations
+
+<div style="text-align: center;">
+  <iframe 
+    src="https://www.youtube.com/embed/4yB7kpTsYaU?si=BccLUJ-5RQqiMYre"  
+    style="width: 70%; height: 400px;" 
+    frameborder="0" 
+    allowfullscreen>
+  </iframe>
+</div>
+<p style="text-align: center;">
+  <b>aniML: an ecologist-friendly accelerometer-based animal behaviour R package</b>: December 1st 2026.  Ecological Society of Australia Conference. Brisbane, Australia.
+</p>
+
 <div style="text-align: center;">
   <iframe 
     src="https://www.youtube.com/embed/AqJx3ZIPAJI?si=fO74chF7y2kH19go"  
